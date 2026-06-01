@@ -1,0 +1,6 @@
+{
+  "name": "Climatic",
+  "description": "Um lindo aplicativo de clima moderno, elegante e responsivo com previsão de 5 dias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Gradient background for testing/visual weight, but mostly it's adaptive -->
+    
+    <!-- Group to center it at 54x54 -->
+    <group
+        android:translateX="24"
+        android:translateY="24">
+        
+        <!-- Sun Base -->
+        <path
+            android:fillColor="#FFC107"
+            android:pathData="M 30,30 m -16,0 a 16,16 0 1,0 32,0 a 16,16 0 1,0 -32,0" />
+            
+        <!-- Sun Rays -->
+        <path
+            android:strokeColor="#FFC107"
+            android:strokeWidth="3.5"
+            android:strokeLineCap="round"
+            android:pathData="
+                M 30,6 v 4 
+                M 30,50 v 4
+                M 6,30 h 4
+                M 50,30 h 4
+                M 13,13 l 3,3
+                M 44,44 l 3,3
+                M 13,47 l 3,-3
+                M 44,16 l 3,-3" />
+                
+        <!-- Cloud (Glassy / semi-transparent) -->
+        <path
+            android:fillColor="#F6FAFF"
+            android:pathData="M 46.5,41 c -0.5,0 -1,-0.1 -1.4,-0.2 C 43.6,33 36.8,27 28.5,27 c -9.1,0 -16.5,7.4 -16.5,16.5 c 0,0.4 0,0.7 0.1,1.1 C 6.5,45.8 2.5,50.7 2.5,56.5 C 2.5,63.4 8.1,69 15,69 h 31.5 c 7.5,0 13.5,-6 13.5,-13.5 C 60,48 54,41 46.5,41 Z" />
+            
+    </group>
+</vector>
